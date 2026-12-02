@@ -84,7 +84,9 @@
   }
   var kaynakSec = document.getElementById("kaynak");
   if (kaynakSec && kaynakParam) {
-    var harita = { instagram: "Instagram", ig: "Instagram", linkedin: "LinkedIn", youtube: "YouTube", yt: "YouTube", google: "Google" };
+    var harita = { instagram: "Instagram", ig: "Instagram", linkedin: "LinkedIn", youtube: "YouTube", yt: "YouTube", google: "Google",
+      afis: "Afiş", "afiş": "Afiş", qr: "Afiş", universite: "Üniversite / topluluk", "üniversite": "Üniversite / topluluk",
+      tavsiye: "Arkadaş tavsiyesi", ilan: "İlan sitesi" };
     var k = harita[kaynakParam.toLowerCase()];
     if (k) kaynakSec.value = k;
   }
