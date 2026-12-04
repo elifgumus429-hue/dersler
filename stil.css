@@ -303,6 +303,21 @@ footer{padding-block:48px 40px}
 .antet .ad{font-family:var(--serif);font-size:22px;color:var(--text)}
 .antet .rol{margin-left:10px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim)}
 .alt-not{margin:16px 0 0;font-size:12px;color:var(--faint)}
+.alt-not a,.onay a{color:var(--dim);text-decoration:underline;text-underline-offset:3px}
+.alt-not a:hover,.onay a:hover{color:var(--text)}
+
+/* ---------- KVKK aydınlatma metni ---------- */
+.yasal{max-width:760px}
+.yasal h1{margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(34px,5vw,52px);line-height:1.08;text-wrap:balance}
+.yasal h2{margin:44px 0 12px;font-family:var(--serif);font-weight:400;font-size:clamp(24px,3vw,30px);line-height:1.15}
+.yasal p,.yasal li{color:var(--dim);font-size:16px;line-height:1.65}
+.yasal p{margin:0 0 12px}
+.yasal ul{margin:0 0 12px;padding-left:20px;display:grid;gap:6px}
+.yasal b{color:var(--text);font-weight:500}
+.yasal a:not(.dugme){color:var(--text);text-decoration:underline;text-underline-offset:3px}
+.yasal-giris{margin-top:18px!important;font-size:18px!important}
+.yasal-tarih{font-family:var(--mono);font-size:12px!important;color:var(--faint)!important}
+.yasal-geri{margin-top:40px!important}
 
 /* telefonda alttaki sabit düğme */
 .alt-cta{display:none}
